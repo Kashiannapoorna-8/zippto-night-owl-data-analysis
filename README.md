@@ -22,7 +22,7 @@ This data analytics project explores late-night grocery delivery performance, fo
 
 | Metric | Value |
 |---|---:|
-| Delivered Orders | 316,981 |
+| Delivered Orders Since Launch | 173,726 |
 | Night Order Share | 16.89% |
 | Night Average Order Value | ₹475.08 |
 | Day Average Order Value | ₹575.30 |
